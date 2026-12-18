@@ -1,9 +1,10 @@
-```
 -- ╔══════════════════════════════════════════════════════════════════╗
 -- ║            yummer^^ — Developer Tool                              ║
 -- ╠══════════════════════════════════════════════════════════════════╣
 -- ║  Version: 4.2.9                                                  ║
 -- ╚══════════════════════════════════════════════════════════════════╝
+-- original script by germlit 
+-- .gg/aQqqqxKYNK
 
 local VERSION = "4.2.9" -- Black/white UI + local icon5 + persistent profiles; local Workspace profile storage
 local SAFE_MODE = false  -- ←SafeMode Flag, Change 'false' to 'true' before executing to enable SafeMode
