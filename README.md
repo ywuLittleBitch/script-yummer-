@@ -1,2 +1,2 @@
 # script-yummer-
-script created by yummer
+script created/modify by yummer for pentesting
